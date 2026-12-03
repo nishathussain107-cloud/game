@@ -8,4 +8,6 @@ function draw() {
     circle(300, 400, 100);
     circle(400, 300, 100); 
     circle(500, 400, 100);
+
+    text("circle");
 }
