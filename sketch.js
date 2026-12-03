@@ -4,4 +4,8 @@ function setup() {
 
 function draw() {
     background(220);
+    circle(200, 300, 100);
+    circle(300, 400, 100);
+    circle(400, 300, 100); 
+    circle(500, 400, 100);
 }
