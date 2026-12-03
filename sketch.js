@@ -27,6 +27,7 @@ function gradient() {
   filterColor.end();
 }
 function draw() {
+    fill(255, 0, 0)
     filter(gradientShader);
     circle(200, 300, 100);
     circle(300, 400, 100);
